@@ -1,4 +1,4 @@
-# AI Document Assistant — RAG Application
+# AI Document Assistant - RAG Application
 
 A production-ready RAG-based document Q&A application that enables semantic search over uploaded documents using LangChain, OpenAI API, and FAISS vector store.
 
